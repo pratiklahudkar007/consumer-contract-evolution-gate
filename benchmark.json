@@ -1,0 +1,294 @@
+{
+  "repeats": 30,
+  "n": 180,
+  "sample_size": 20,
+  "comparisons": 900,
+  "overall": {
+    "structural": {
+      "tp": 90,
+      "fp": 0,
+      "fn": 300,
+      "tn": 510
+    },
+    "declared": {
+      "tp": 240,
+      "fp": 0,
+      "fn": 150,
+      "tn": 510
+    },
+    "sampled": {
+      "tp": 255,
+      "fp": 0,
+      "fn": 135,
+      "tn": 510
+    },
+    "full": {
+      "tp": 330,
+      "fp": 0,
+      "fn": 60,
+      "tn": 510
+    }
+  },
+  "by_scenario": {
+    "add_field": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "declared": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "sampled": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "full": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      }
+    },
+    "narrow_status": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "declared": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "sampled": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      },
+      "full": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90
+      }
+    },
+    "drop_note": {
+      "structural": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      },
+      "declared": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      },
+      "sampled": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      },
+      "full": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      }
+    },
+    "rename_amount": {
+      "structural": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "declared": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "sampled": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "full": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      }
+    },
+    "unit_change": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "declared": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "sampled": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "full": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      }
+    },
+    "enum_expansion": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "tn": 60
+      },
+      "declared": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      },
+      "sampled": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      },
+      "full": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      }
+    },
+    "nullable_amount": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "declared": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "sampled": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      },
+      "full": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      }
+    },
+    "runtime_bad_type": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "declared": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "sampled": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 50,
+        "tn": 30
+      },
+      "full": {
+        "tp": 60,
+        "fp": 0,
+        "fn": 0,
+        "tn": 30
+      }
+    },
+    "runtime_bad_region": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "tn": 60
+      },
+      "declared": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 30,
+        "tn": 60
+      },
+      "sampled": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 25,
+        "tn": 60
+      },
+      "full": {
+        "tp": 30,
+        "fp": 0,
+        "fn": 0,
+        "tn": 60
+      }
+    },
+    "hidden_meaning": {
+      "structural": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "declared": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "sampled": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      },
+      "full": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 60,
+        "tn": 30
+      }
+    }
+  }
+}
